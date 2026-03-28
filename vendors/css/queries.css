@@ -1,0 +1,303 @@
+
+/*1024 to 1200px*/
+@media only screen and (max-width:1200px){
+
+
+}
+
+/*768 to 1023px*/
+@media only screen and (max-width:1023px){
+.footer{
+    width: 100%;
+    margin-left: 50px;
+}
+.right{
+    margin-right: 30px;
+}
+.left h2{
+    font-size: 2.3rem;
+}
+}
+
+/*481 to 767px*/
+@media only screen and (max-width:767px){
+    body{
+        font-size: 16px;
+    }
+    section{
+            padding: 30px 0px;
+        }
+  .col{
+       width: 100%;
+       margin: 0 0 4% 0;
+  }
+
+  .nav-list{
+    display: none;
+  }
+  .hero-box{
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+ }
+ .hero-box h2{
+    font-size: 2rem;
+    text-align: center;
+ }
+ .hero-box{
+    font-size: 2.2rem;
+    text-align: center;
+ }
+ .left p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    /* services */
+      .card {
+        height: auto;
+        padding-top: 30px;
+    }
+
+    .grid {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .card-content {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .left2,
+    .right2 {
+        flex-basis: 100%;
+    }
+
+    .service {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .service span {
+        font-size: 14px;
+    }
+
+    .add {
+        align-self: flex-end;
+    }
+
+    .right2 {
+        height: auto;
+    }
+
+    .added-items {
+        max-height: 200px;
+    }
+
+    .tittle-point ul {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .flex-form {
+        flex-direction: column;
+    }
+
+    .form-email,
+    .form-tel {
+        width: 100%;
+    }
+
+    .total {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .booking {
+        font-size: 14px;
+    }
+
+    /* news subscription*/ 
+     .news-sub {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .heading h2 {
+        font-size: 120%;
+    }
+
+    .form-btn {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .name2,
+    .email2 {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .btn2 {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    /* hero section */
+    .hero-box {
+        grid-template-columns: 1fr;
+        margin-left: 0;
+        width: 100%;
+        padding: 0 30px;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .left h1 {
+        padding-top: 30px;
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .left h2 {
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .left p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .btn {
+        font-size: 1.05rem;
+        padding: 12px 16px;
+    }
+
+    .hero-img {
+        max-width: 380px;
+        height: auto;
+    } 
+}
+
+/*0 to 480px*/
+@media only screen and (max-width: 480px){
+  .grid{
+    display: flex;
+    flex-direction: row;
+  }
+
+  /* services*/
+  .card {
+        height: auto;
+        padding-top: 40px;
+    }
+
+    .grid {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .card-content {
+        width: 100%;
+    }
+
+    .left2,
+    .right2 {
+        flex-basis: 100%;
+    }
+
+    .service {
+        gap: 10px;
+    }
+
+    .right2 {
+        height: auto;
+    }
+
+    .added-items {
+        max-height: 250px;
+    }
+
+    .flex-form {
+        gap: 10px;
+    }
+
+    .total {
+        text-align: right;
+    }
+
+    /*news subscription */
+      .news-sub {
+        flex-direction: column;
+        gap: 25px;
+        padding: 0 30px;
+        text-align: center;
+    }
+
+    .heading h2 {
+        font-size: 140%;
+    }
+
+    .form-btn {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .btn2 {
+        grid-column: span 2; /* button full width */
+        font-size: 14px;
+    }
+
+    /* hero section*/
+     .hero-box {
+        grid-template-columns: 1fr;
+        margin-left: 0;
+        width: 100%;
+        padding: 0 15px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .left h1 {
+        padding-top: 20px;
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .left h2 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .left p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    .right {
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+    }
+}
